@@ -1,7 +1,9 @@
 # Overprint alphabet
 
-- `index.html`: the letters A to Z
-- `type.html`: type anything and it prints as you type
+**Live site: [yi-xuen.github.io/3D-overprint-texts](https://yi-xuen.github.io/3D-overprint-texts/)**
+
+- [A to Z](https://yi-xuen.github.io/3D-overprint-texts/) (`index.html`): the whole alphabet
+- [Type your own](https://yi-xuen.github.io/3D-overprint-texts/type.html) (`type.html`): type anything and it prints as you type
 
 Letters as chunky 3D blocks in transparent inks that multiply where they overlap, drawn with Three.js.
 
