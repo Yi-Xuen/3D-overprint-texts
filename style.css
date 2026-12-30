@@ -1,0 +1,36 @@
+@font-face{font-family:Grandstander;font-weight:600;font-display:swap;src:url(vendor/grandstander/grandstander-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Grandstander;font-weight:800;font-display:swap;src:url(vendor/grandstander/grandstander-latin-800-normal.woff2) format("woff2")}
+/* One palette on purpose: multiplied inks only work on light paper. */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;--pr:0px;--pb:0px;--kb:0px;color-scheme:light;background:#fdfdf7;color:#231136;font:600 16px/1.3 Grandstander,"Trebuchet MS",sans-serif;overflow:hidden}
+canvas{position:fixed;left:0;top:0;width:calc(100% - var(--pr));height:calc(100% - var(--pb) - var(--kb));display:block;touch-action:none;cursor:grab;outline:0}
+canvas:active{cursor:grabbing}
+canvas.hit{cursor:pointer}
+nav{position:fixed;inset:auto var(--pr) calc(var(--pb) + var(--kb)) 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:0 16px 12px;pointer-events:none}
+nav button,nav a,nav textarea{pointer-events:auto}
+nav p{margin:0}
+button,nav a{font:inherit;color:#231136;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:4px 16px 0;border:0;border-radius:5px 8px 4px 9px;background:#fde400;cursor:pointer}
+button:hover,nav a:hover{background:#ffef55}
+button:focus-visible,nav a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #231136;outline-offset:2px}
+#panel{position:fixed;inset:0 0 0 auto;width:300px;overflow-y:auto;padding:16px;background:#fff;color:#231136;overscroll-behavior:contain;border-left:3px solid #231136}
+body.open{--pr:300px}
+@media(max-width:640px){body.open{--pr:0px;--pb:46%}#panel{inset:auto 0 0;width:auto;height:46%;border-left:0;border-top:3px solid #231136}}
+.head{display:flex;justify-content:space-between;align-items:center}
+h1,h2{margin:0;font-weight:800;line-height:1.1}h1{font-size:24px}h2{font-size:18px;margin:24px 0 8px}
+.row{display:grid;grid-template-columns:1fr auto;align-items:center;font-size:15px}
+.row input{grid-column:1/-1;width:100%;height:30px;margin:0;accent-color:#ab1f82;cursor:pointer}
+.row output{font-variant-numeric:tabular-nums}
+.inks{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;font-size:13px;text-align:center}
+.inks input{display:block;width:100%;height:44px;padding:0;border:0;background:none;cursor:pointer}
+.inks input::-webkit-color-swatch-wrapper{padding:0}
+.inks input::-webkit-color-swatch{border:1px solid #23113655;border-radius:5px 8px 4px 9px}
+.inks input::-moz-color-swatch{border:1px solid #23113655;border-radius:5px 8px 4px 9px}
+.check{display:flex;gap:10px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+.check input{width:22px;height:22px;margin:0;accent-color:#ab1f82}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+[hidden]{display:none!important}
+#msg{position:fixed;inset:0;display:grid;place-content:center;text-align:center;padding:24px;pointer-events:none}
+nav textarea{flex:1 1 100%;max-width:640px;height:50px;resize:none;margin:0 max(0px,50% - 320px);padding:12px 14px 8px;font:inherit;font-size:18px;color:#231136;background:#fff;border:3px solid #231136;border-radius:5px 8px 4px 9px}
+#miss{flex:1 1 100%;text-align:center}
+@media(max-width:640px){nav{gap:6px}nav .hint{flex:1 1 100%;text-align:center}nav button,nav a{padding-inline:13px}}

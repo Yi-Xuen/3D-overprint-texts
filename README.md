@@ -1,26 +1,31 @@
 # Overprint alphabet
 
-The letters A to Z as chunky 3D blocks in transparent inks that multiply where they overlap, drawn with Three.js.
+- `index.html`: the letters A to Z
+- `type.html`: type anything and it prints as you type
+
+Letters as chunky 3D blocks in transparent inks that multiply where they overlap, drawn with Three.js.
 
 ## Run it
 
-Open `index.html` in a browser. There is no build step or install, and it works offline. Keep the `vendor` folder next to it.
+Open `index.html` in a browser. There is no build step or install, and it works offline. Keep all the files together.
 
 To host it on GitHub Pages: Settings → Pages → Deploy from a branch → `main`, `/ (root)`.
 
 ## Use it
 
 - Drag to turn the letters.
-- Tap a letter or press its key to enlarge it. Arrow keys step through, Esc goes back.
+- Tap a letter to enlarge it (on the A to Z page, you can also press its key). Arrow keys step through, Esc goes back.
+- On the typing page, Enter starts a new line. It draws A to Z, accented capitals, 0 to 9 and common punctuation, up to 200 characters. Lowercase prints as capitals.
 - Open **Controls** to change inks, print, shape, motion and sparkles. Changes are remembered in your browser.
 
 ## Change the defaults
 
-Everything is in `index.html`:
+Both pages share `overprint.js` and `style.css`. In `overprint.js`:
 
 - `INKS`: the nine ink colours and the paper
 - `GROUPS`: every slider, as `[key, label, min, max, step, default]`
 - `GLYPHS`: each letter's outline, wall inks, resting angle and sparkle position
+- `EXTRA`: numbers and signs
 
 ## Credits
 

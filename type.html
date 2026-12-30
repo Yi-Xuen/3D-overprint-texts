@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Overprint type</title>
+<meta name="description" content="Type anything and watch it print as chunky 3D letters in bright see-through inks that darken where they overlap. Drag to turn the letters, tap one to enlarge it, and use the controls to change inks, shape, motion and sparkles.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-type>
+<canvas id="c" role="img" aria-label="Your text in three-dimensional overlapping inks"></canvas>
+<p id="msg">Mixing the inks…</p>
+<nav id="all" hidden><p id="miss" role="status" hidden></p><textarea id="text" rows="1" maxlength="200" aria-label="Your text" placeholder="Type anything" autocomplete="off" spellcheck="false">Type anything!</textarea><button id="spin">Spin all</button><button id="open" aria-controls="panel">Controls</button><a href="index.html">A to Z</a></nav>
+<nav id="one" hidden><button id="prev">Previous</button><button id="back">All text</button><button id="next">Next</button></nav>
+<script src="vendor/three/three.min.js"></script>
+<script src="overprint.js"></script>
+</body>
+</html>
